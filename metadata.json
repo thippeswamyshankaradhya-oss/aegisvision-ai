@@ -1,0 +1,6 @@
+{
+  "name": "AegisVision - AI Shelf Inventory & Warehouse Reconciliation",
+  "description": "Enterprise CCTV-driven shelf auditing, real-time computer vision product detection, planogram compliance, warehouse inventory reconciliation, and automated replenishment engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
